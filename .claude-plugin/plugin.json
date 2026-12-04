@@ -1,0 +1,19 @@
+{
+  "name": "menopause-sleep-mood-starter",
+  "displayName": "Menopause Sleep, Mood & Anxiety Guide - Free Starter",
+  "version": "1.0.0",
+  "description": "A warm, evidence-based introduction for women in perimenopause and menopause in Canada and the United States to the sleep problems, anxiety, irritability, low mood and feeling unlike yourself that many women notice: what women experience, how common it is, why it happens, why it is worth taking seriously, and the warning signs that need a doctor or help right away. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/menopause-sleep-mood-starter",
+  "supportUrl": "https://github.com/Kev-Dani/menopause-sleep-mood-starter/issues",
+  "keywords": [
+    "menopause",
+    "sleep",
+    "anxiety",
+    "mood",
+    "perimenopause",
+    "women's health"
+  ]
+}
